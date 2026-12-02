@@ -6,23 +6,12 @@ of ECG signals. Each graph contains 15 nodes with each node corresponding to one
 
 """
 
-from torch.utils.data import DataLoader
-from model import GraphConvBinaryClassifier
-from model import GraphSageBinaryClassifier
-from model import SimpleGraphConvBinaryClassifier
-from model import GraphAttentionConvBinaryClassifier
-from data import collate
-from data import PtbEcgDataSet
 import logging
-import torch.nn as nn
-import torch.optim as optim
-import numpy as np
-import torch
-from torch.utils.data import random_split
-import visdom
-from sklearn.metrics import roc_auc_score
 import argparse
-
+import torch
+import visdom
+from torch.utils.data import DataLoader
+from torch.utils.data import random_split
 
 logger_level = logging.INFO
 
